@@ -1,0 +1,18 @@
+# Binaires compilés
+/portscan
+*.exe
+/dist/
+
+# Tests et couverture
+*.test
+*.out
+coverage.*
+
+# Résultats de scan
+resultat*.json
+
+# Éditeurs et système
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
